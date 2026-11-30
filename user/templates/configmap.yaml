@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: user-config
+  namespace: roboshop
+data:
+  MONGO: "{{ .Values.configmap.MONGO }}"
+  REDIS_URL: "{{ .Values.configmap.REDIS_URL }}" 
+  MONGO_URL: "{{ .Values.configmap.MONGO_URL }}"
